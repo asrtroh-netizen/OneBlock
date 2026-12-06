@@ -1,8 +1,8 @@
 {
   "source": "https://raw.githubusercontent.com/ignaciocastro/a-dove-is-dumb/main/clash.yaml",
   "upstream_repository": "https://github.com/ignaciocastro/a-dove-is-dumb",
-  "generated_at_utc": "2026-12-05T12:16:41+00:00",
-  "domain_count": 7616,
+  "generated_at_utc": "2026-12-06T12:14:27+00:00",
+  "domain_count": 7617,
   "outputs": {
     "karing": "one-block.json",
     "mihomo_openclash_yaml": "one-block.yaml",
